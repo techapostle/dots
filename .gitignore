@@ -1,0 +1,24 @@
+# Ignore everything
+/*
+
+# But keep the .gitignore file itself
+!/.gitignore
+
+# Unignore the directories you want
+!/hypr/
+!/quickshell/
+!/illogical-impulse
+!/fastfetch/
+!/zsh/
+!/shell/
+
+# And unignore everything inside them
+!/hypr/**
+!/quickshell/**
+!/illogical-impulse/**
+!/fastfetch/**
+!/zsh/**
+!/shell/**
+
+# Except for ohmyzsh
+/zsh/ohmyzsh
