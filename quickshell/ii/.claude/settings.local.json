@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r /home/peter/.config/quickshell/ii/modules/ii/onScreenKeyboard /home/peter/.config/quickshell/ii/modules/ii/onScreenKeyboard.bak && cp /home/peter/.config/quickshell/ii/services/HyprlandXkb.qml /home/peter/.config/quickshell/ii/services/HyprlandXkb.qml.bak)",
+      "Bash(git -C /home/peter/.config/quickshell/ii log --oneline -20)",
+      "Bash(ls /home/peter/.config/quickshell/ii/services/*.qml | head -20)",
+      "Bash(chmod +x /home/peter/.config/quickshell/ii/scripts/keyboard_monitor.py)",
+      "Bash(timeout 1 python3 /home/peter/.config/quickshell/ii/scripts/keyboard_monitor.py 2>&1 || true)"
+    ]
+  }
+}

@@ -8,11 +8,11 @@
 
 [ -f "$MBSYNCRC" ] && alias mbsync='mbsync -c $MBSYNCRC'
 
-# sudo not required for some system commands
-# for command in mount umount sv pacman updatedb su shutdown poweroff reboot; do
-#   alias $command="sudo $command"
-# done
-# unset command
+# Set some kitty related aliases if term is kitty
+if [ "$TERM" = "xterm-kitty" ]; then
+  alias \
+    kssh="kitty +kitten ssh"
+fi
 
 se() {
   choice="$(find ~/.local/bin -mindepth 1 -printf '%P\n' | fzf)"
@@ -68,10 +68,3 @@ alias \
   yaypeek="yay -Qua" \
   install="yay -S" \
   pinstall="sudo pacman -S"
-
-#misc
-alias \
-  skyrimpostmod="bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-Linux/main/binaries/omni-guides.sh)
-" \
-  wabbajackpreinstall="bash <(curl -s https://raw.githubusercontent.com/Omni-guides/Wabbajack-Modlist-Linux/refs/heads/main/binaries/WabbajackProton.sh)
-"

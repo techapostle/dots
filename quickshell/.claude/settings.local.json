@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -1 /home/peter/.config/quickshell/ii/services/*.qml | head -25)",
+      "Bash(ls -la /home/peter/.config/quickshell/ii/modules/common/*.qml 2>/dev/null | head -20)",
+      "Bash(ls -la /home/peter/.config/quickshell/ii/*.qml /home/peter/.config/quickshell/ii/*.ini /home/peter/.config/quickshell/ii/*.json 2>/dev/null)",
+      "Bash(ls -la /home/peter/.config/quickshell/ii/*.qml /home/peter/.config/quickshell/ii/*.json /home/peter/.config/quickshell/ii/.qmlformat.ini 2>/dev/null | head -20)",
+      "Bash(ls -la /home/peter/.config/quickshell/ii/modules/common/*.qml | wc -l && ls -1 /home/peter/.config/quickshell/ii/modules/common/*.qml)",
+      "Bash(ls -1 /home/peter/.config/quickshell/ii/modules/ii/*.qml)",
+      "Bash(find /home/peter/.config/quickshell/ii -type f \\\\\\( -name \"*.qml\" -o -name \"*.js\" -o -name \"*.json\" -o -name \"*.py\" -o -name \"*.sh\" \\\\\\) -exec wc -l {} + | tail -1)",
+      "Bash(find /home/peter/.config/quickshell/ii/modules/ii -name \"*.qml\" -exec grep -l \"MouseArea\\\\|RightClickMenu\\\\|onRightClicked\\\\|onLongPressed\\\\|onPressAndHold\" {} \\\\; | xargs grep -l \"osk\\\\|keyboard\" 2>/dev/null)"
+    ]
+  }
+}

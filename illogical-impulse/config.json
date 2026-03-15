@@ -325,7 +325,7 @@
         "timeout": 100
     },
     "osk": {
-        "layout": "qwerty_full",
+        "layout": "English (US)",
         "pinnedOnStartup": false
     },
     "overlay": {
